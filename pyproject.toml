@@ -1,0 +1,19 @@
+[project]
+name = "comfyui-din-model-path-resolver"
+description = "ComfyUI extension that repairs moved model paths by finding exact filenames across registered model directories."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/DIN-ComfyTools/ComfyUI-DIN-Model-Path-Resolver"
+Repository = "https://github.com/DIN-ComfyTools/ComfyUI-DIN-Model-Path-Resolver"
+Issues = "https://github.com/DIN-ComfyTools/ComfyUI-DIN-Model-Path-Resolver/issues"
+
+[tool.comfy]
+PublisherId = "din-comfytools"
+DisplayName = "ComfyUI DIN Model Path Resolver"
